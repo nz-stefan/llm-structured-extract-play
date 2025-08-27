@@ -1,0 +1,8 @@
+.Renviron
+.Rhistory
+.cache/
+.config/
+.local/
+.quarto/
+*.html
+*.duckdb

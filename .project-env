@@ -1,0 +1,4 @@
+PROJECT_NAME=llm-structured-extract
+DOCKER_IMAGE=project/llm-structured-extract
+DOCKER_PORT=8794   # <---- change port here to avoid clashes with other Rstudio containers
+
